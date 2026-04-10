@@ -24,14 +24,18 @@ const ServicesSection = () => {
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {services.map((s) => (
-            <div key={s.title} className="animate-fade-up glass-card rounded-2xl p-8 group hover:border-primary/30 hover:shadow-[0_0_30px_rgba(0,212,170,0.1)] transition-all duration-300 hover:-translate-y-1">
+            <a
+              key={s.title}
+              href="#contact"
+              className="animate-fade-up glass-card rounded-2xl p-8 group hover:border-primary/30 hover:shadow-[0_0_30px_rgba(0,230,180,0.12)] transition-all duration-300 hover:-translate-y-1 block"
+            >
               <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-5 group-hover:bg-primary/20 transition-colors">
                 <s.icon className="text-primary" size={26} />
               </div>
               <h3 className="text-xl font-semibold text-foreground mb-3">{s.title}</h3>
               <p className="text-muted-foreground text-sm leading-relaxed mb-4">{s.desc}</p>
-              <span className="text-primary text-sm font-medium cursor-pointer hover:underline">Learn More →</span>
-            </div>
+              <span className="text-primary text-sm font-medium group-hover:underline">Get Started →</span>
+            </a>
           ))}
         </div>
       </div>

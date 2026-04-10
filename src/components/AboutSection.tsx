@@ -35,10 +35,10 @@ const SkillBar = ({ name, percent }: { name: string; percent: number }) => {
     <div ref={ref}>
       <div className="flex justify-between text-sm mb-1">
         <span className="text-foreground">{name}</span>
-        <span className="text-primary">{percent}%</span>
+        <span className="text-primary font-medium">{percent}%</span>
       </div>
-      <div className="h-2 bg-muted rounded-full overflow-hidden">
-        <div className="h-full bg-primary rounded-full transition-all duration-1000 ease-out" style={{ width: `${width}%` }} />
+      <div className="h-2.5 bg-muted rounded-full overflow-hidden">
+        <div className="h-full bg-gradient-to-r from-primary to-secondary rounded-full transition-all duration-1000 ease-out" style={{ width: `${width}%` }} />
       </div>
     </div>
   );
@@ -53,7 +53,7 @@ const AboutSection = () => {
         <div className="grid lg:grid-cols-2 gap-16 items-start">
           <div className="animate-fade-up">
             <div className="aspect-square max-w-md mx-auto rounded-2xl gradient-border overflow-hidden bg-muted flex items-center justify-center">
-              <div className="text-8xl font-bold text-primary/30">M</div>
+              <div className="text-8xl font-bold text-gradient-static">M</div>
             </div>
           </div>
 
@@ -66,7 +66,7 @@ const AboutSection = () => {
 
             <div className="grid grid-cols-2 gap-4 mb-10">
               {stats.map((stat) => (
-                <div key={stat.label} className="glass-card rounded-xl p-4 text-center">
+                <div key={stat.label} className="glass-card rounded-xl p-4 text-center hover:border-primary/20 transition-all">
                   <stat.icon className="text-primary mx-auto mb-2" size={24} />
                   <span className="text-sm font-medium text-foreground">{stat.label}</span>
                 </div>
@@ -77,7 +77,7 @@ const AboutSection = () => {
               {skills.map((skill) => <SkillBar key={skill.name} {...skill} />)}
             </div>
 
-            <a href="#" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-full hover:scale-105 transition-transform">
+            <a href="https://fiverr.com/abdulmalik094" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-6 py-3 bg-primary text-primary-foreground font-semibold rounded-full hover:scale-105 transition-transform glow-teal-sm">
               <Download size={18} /> Download Resume
             </a>
           </div>
