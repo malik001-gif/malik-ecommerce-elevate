@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -15,16 +15,16 @@
     --popover: 220 30% 10%;
     --popover-foreground: 210 20% 98%;
 
-    --primary: 168 100% 42%;
+    --primary: 165 100% 45%;
     --primary-foreground: 222 50% 8%;
 
-    --secondary: 239 84% 67%;
+    --secondary: 245 80% 67%;
     --secondary-foreground: 210 20% 98%;
 
     --muted: 220 20% 14%;
     --muted-foreground: 218 11% 65%;
 
-    --accent: 168 100% 42%;
+    --accent: 165 100% 45%;
     --accent-foreground: 222 50% 8%;
 
     --destructive: 0 84% 60%;
@@ -32,18 +32,18 @@
 
     --border: 0 0% 100% / 0.08;
     --input: 0 0% 100% / 0.08;
-    --ring: 168 100% 42%;
+    --ring: 165 100% 45%;
 
     --radius: 0.75rem;
 
     --sidebar-background: 222 50% 8%;
     --sidebar-foreground: 210 20% 98%;
-    --sidebar-primary: 168 100% 42%;
+    --sidebar-primary: 165 100% 45%;
     --sidebar-primary-foreground: 222 50% 8%;
     --sidebar-accent: 220 20% 14%;
     --sidebar-accent-foreground: 210 20% 98%;
     --sidebar-border: 0 0% 100% / 0.08;
-    --sidebar-ring: 168 100% 42%;
+    --sidebar-ring: 165 100% 45%;
 
     --navy-deep: 226 56% 8%;
     --navy-light: 228 57% 12%;
@@ -70,16 +70,22 @@
 @layer utilities {
   .glass-card {
     background: rgba(255, 255, 255, 0.04);
-    backdrop-filter: blur(12px);
+    backdrop-filter: blur(16px);
     border: 1px solid rgba(255, 255, 255, 0.08);
   }
 
+  .glass-card-elevated {
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
   .glow-teal {
-    box-shadow: 0 0 20px rgba(0, 212, 170, 0.3), 0 0 40px rgba(0, 212, 170, 0.1);
+    box-shadow: 0 0 20px rgba(0, 230, 180, 0.35), 0 0 60px rgba(0, 230, 180, 0.1);
   }
 
   .glow-teal-sm {
-    box-shadow: 0 0 10px rgba(0, 212, 170, 0.2);
+    box-shadow: 0 0 12px rgba(0, 230, 180, 0.25);
   }
 
   .gradient-border {
@@ -92,9 +98,9 @@
     inset: -1px;
     border-radius: inherit;
     padding: 1px;
-    background: linear-gradient(135deg, rgba(0, 212, 170, 0.5), rgba(99, 102, 241, 0.5), rgba(0, 212, 170, 0.5));
-    background-size: 200% 200%;
-    animation: gradient-shift 4s ease infinite;
+    background: linear-gradient(135deg, rgba(0, 230, 180, 0.6), rgba(99, 102, 241, 0.6), rgba(236, 72, 153, 0.4), rgba(0, 230, 180, 0.6));
+    background-size: 300% 300%;
+    animation: gradient-shift 5s ease infinite;
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
     -webkit-mask-composite: xor;
@@ -103,7 +109,16 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(168, 100%, 42%), hsl(239, 84%, 67%));
+    background: linear-gradient(135deg, hsl(165, 100%, 45%), hsl(245, 80%, 67%), hsl(330, 80%, 60%));
+    background-size: 200% 200%;
+    animation: gradient-shift 4s ease infinite;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .text-gradient-static {
+    background: linear-gradient(135deg, hsl(165, 100%, 45%), hsl(245, 80%, 67%));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -118,6 +133,12 @@
   .animate-fade-up.visible {
     opacity: 1;
     transform: translateY(0);
+  }
+
+  .shimmer {
+    background: linear-gradient(110deg, transparent 25%, rgba(255,255,255,0.05) 50%, transparent 75%);
+    background-size: 200% 100%;
+    animation: shimmer 3s ease-in-out infinite;
   }
 }
 
@@ -146,6 +167,16 @@
   50% { opacity: 0.8; }
 }
 
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+@keyframes popup-in {
+  from { opacity: 0; transform: scale(0.9) translateY(20px); }
+  to { opacity: 1; transform: scale(1) translateY(0); }
+}
+
 .animate-float {
   animation: float 3s ease-in-out infinite;
 }
@@ -160,4 +191,8 @@
 
 .animate-float-delay-2 {
   animation: float 3s ease-in-out infinite 1s;
+}
+
+.animate-popup-in {
+  animation: popup-in 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }

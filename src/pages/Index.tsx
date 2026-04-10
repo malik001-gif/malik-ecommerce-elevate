@@ -11,6 +11,7 @@ import BlogSection from '@/components/BlogSection';
 import FaqSection from '@/components/FaqSection';
 import ContactSection from '@/components/ContactSection';
 import Footer from '@/components/Footer';
+import EmailPopup from '@/components/EmailPopup';
 
 const Index = () => {
   return (
@@ -28,6 +29,7 @@ const Index = () => {
       <FaqSection />
       <ContactSection />
       <Footer />
+      <EmailPopup />
     </div>
   );
 };
