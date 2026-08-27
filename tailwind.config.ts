@@ -61,17 +61,18 @@ export default {
           ring: "hsl(var(--sidebar-ring))",
         },
         navy: {
-          deep: '#0A0F1E',
-          light: '#0D1530',
-          card: '#111827',
+          deep: 'hsl(var(--navy-deep))',
+          light: 'hsl(var(--navy-light))',
+          card: 'hsl(var(--card))',
         },
         teal: {
-          DEFAULT: '#00D4AA',
-          glow: 'rgba(0, 212, 170, 0.3)',
+          DEFAULT: 'hsl(var(--primary))',
+          glow: 'hsl(var(--primary) / 0.3)',
         },
         indigo: {
-          DEFAULT: '#6366F1',
+          DEFAULT: 'hsl(var(--secondary))',
         },
+
       },
       borderRadius: {
         lg: "var(--radius)",
