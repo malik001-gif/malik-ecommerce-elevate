@@ -3,13 +3,15 @@ import { Menu, X } from 'lucide-react';
 
 const navLinks = [
   { label: 'Home', href: '#home' },
+  { label: 'Results', href: '#results' },
   { label: 'About', href: '#about' },
   { label: 'Services', href: '#services' },
   { label: 'Portfolio', href: '#portfolio' },
-  { label: 'Testimonials', href: '#testimonials' },
-  { label: 'Blog', href: '#blog' },
+  { label: 'Reviews', href: '#testimonials' },
+  { label: 'Resources', href: '#resources' },
   { label: 'Contact', href: '#contact' },
 ];
+
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);

@@ -1,12 +1,17 @@
 import Navbar from '@/components/Navbar';
 import HeroSection from '@/components/HeroSection';
+import ResultsSection from '@/components/ResultsSection';
+import ExploreSection from '@/components/ExploreSection';
 import AboutSection from '@/components/AboutSection';
 import ServicesSection from '@/components/ServicesSection';
+import PlatformsSection from '@/components/PlatformsSection';
 import WhyChooseSection from '@/components/WhyChooseSection';
 import PortfolioSection from '@/components/PortfolioSection';
 import ProcessSection from '@/components/ProcessSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import PricingSection from '@/components/PricingSection';
+import AuditSection from '@/components/AuditSection';
+import ResourcesSection from '@/components/ResourcesSection';
 import BlogSection from '@/components/BlogSection';
 import FaqSection from '@/components/FaqSection';
 import ContactSection from '@/components/ContactSection';
@@ -18,13 +23,18 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Navbar />
       <HeroSection />
+      <ResultsSection />
+      <ExploreSection />
       <AboutSection />
       <ServicesSection />
+      <PlatformsSection />
       <WhyChooseSection />
       <PortfolioSection />
       <ProcessSection />
       <TestimonialsSection />
       <PricingSection />
+      <AuditSection />
+      <ResourcesSection />
       <BlogSection />
       <FaqSection />
       <ContactSection />
@@ -35,3 +45,4 @@ const Index = () => {
 };
 
 export default Index;
+
