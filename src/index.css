@@ -6,50 +6,51 @@
 
 @layer base {
   :root {
-    --background: 222 50% 8%;
-    --foreground: 210 20% 98%;
+    --background: 0 0% 100%;
+    --foreground: 222 47% 11%;
 
-    --card: 220 30% 10%;
-    --card-foreground: 210 20% 98%;
+    --card: 0 0% 100%;
+    --card-foreground: 222 47% 11%;
 
-    --popover: 220 30% 10%;
-    --popover-foreground: 210 20% 98%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222 47% 11%;
 
-    --primary: 165 100% 45%;
-    --primary-foreground: 222 50% 8%;
+    --primary: 168 92% 36%;
+    --primary-foreground: 0 0% 100%;
 
-    --secondary: 245 80% 67%;
-    --secondary-foreground: 210 20% 98%;
+    --secondary: 245 80% 58%;
+    --secondary-foreground: 0 0% 100%;
 
-    --muted: 220 20% 14%;
-    --muted-foreground: 218 11% 65%;
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 18% 42%;
 
-    --accent: 165 100% 45%;
-    --accent-foreground: 222 50% 8%;
+    --accent: 168 92% 36%;
+    --accent-foreground: 0 0% 100%;
 
-    --destructive: 0 84% 60%;
-    --destructive-foreground: 210 20% 98%;
+    --destructive: 0 84% 55%;
+    --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 100% / 0.08;
-    --input: 0 0% 100% / 0.08;
-    --ring: 165 100% 45%;
+    --border: 214 25% 88%;
+    --input: 214 25% 88%;
+    --ring: 168 92% 36%;
 
     --radius: 0.75rem;
 
-    --sidebar-background: 222 50% 8%;
-    --sidebar-foreground: 210 20% 98%;
-    --sidebar-primary: 165 100% 45%;
-    --sidebar-primary-foreground: 222 50% 8%;
-    --sidebar-accent: 220 20% 14%;
-    --sidebar-accent-foreground: 210 20% 98%;
-    --sidebar-border: 0 0% 100% / 0.08;
-    --sidebar-ring: 165 100% 45%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 222 47% 11%;
+    --sidebar-primary: 168 92% 36%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 222 47% 11%;
+    --sidebar-border: 214 25% 88%;
+    --sidebar-ring: 168 92% 36%;
 
-    --navy-deep: 226 56% 8%;
-    --navy-light: 228 57% 12%;
-    --glass-bg: 0 0% 100% / 0.04;
-    --glass-border: 0 0% 100% / 0.08;
+    --navy-deep: 0 0% 100%;
+    --navy-light: 195 60% 97%;
+    --glass-bg: 0 0% 100%;
+    --glass-border: 214 25% 88%;
   }
+
 }
 
 @layer base {
@@ -69,23 +70,25 @@
 
 @layer utilities {
   .glass-card {
-    background: rgba(255, 255, 255, 0.04);
+    background: hsl(var(--card));
     backdrop-filter: blur(16px);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    border: 1px solid hsl(var(--border));
+    box-shadow: 0 4px 20px -8px hsl(222 47% 11% / 0.12);
   }
 
   .glass-card-elevated {
-    background: rgba(255, 255, 255, 0.06);
+    background: hsl(var(--card));
     backdrop-filter: blur(20px);
-    border: 1px solid rgba(255, 255, 255, 0.12);
+    border: 1px solid hsl(var(--border));
+    box-shadow: 0 16px 40px -16px hsl(222 47% 11% / 0.18);
   }
 
   .glow-teal {
-    box-shadow: 0 0 20px rgba(0, 230, 180, 0.35), 0 0 60px rgba(0, 230, 180, 0.1);
+    box-shadow: 0 10px 24px -8px hsl(var(--primary) / 0.5), 0 0 40px hsl(var(--primary) / 0.15);
   }
 
   .glow-teal-sm {
-    box-shadow: 0 0 12px rgba(0, 230, 180, 0.25);
+    box-shadow: 0 6px 16px -6px hsl(var(--primary) / 0.45);
   }
 
   .gradient-border {
@@ -97,8 +100,8 @@
     position: absolute;
     inset: -1px;
     border-radius: inherit;
-    padding: 1px;
-    background: linear-gradient(135deg, rgba(0, 230, 180, 0.6), rgba(99, 102, 241, 0.6), rgba(236, 72, 153, 0.4), rgba(0, 230, 180, 0.6));
+    padding: 1.5px;
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(330 85% 58%), hsl(var(--primary)));
     background-size: 300% 300%;
     animation: gradient-shift 5s ease infinite;
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -109,7 +112,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(165, 100%, 45%), hsl(245, 80%, 67%), hsl(330, 80%, 60%));
+    background: linear-gradient(135deg, hsl(168 92% 34%), hsl(245 80% 58%), hsl(330 85% 55%));
     background-size: 200% 200%;
     animation: gradient-shift 4s ease infinite;
     -webkit-background-clip: text;
@@ -118,10 +121,11 @@
   }
 
   .text-gradient-static {
-    background: linear-gradient(135deg, hsl(165, 100%, 45%), hsl(245, 80%, 67%));
+    background: linear-gradient(135deg, hsl(168 92% 34%), hsl(245 80% 58%));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+
   }
 
   .animate-fade-up {
