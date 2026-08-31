@@ -72,7 +72,7 @@ const HeroSection = () => {
       </div>
 
       {/* Marquee */}
-      <div className="absolute bottom-0 left-0 right-0 py-4 bg-muted/50 border-t border-b border-[rgba(255,255,255,0.05)] overflow-hidden">
+      <div className="absolute bottom-0 left-0 right-0 py-4 bg-foreground text-background border-y border-foreground overflow-hidden">
         <div className="flex animate-marquee whitespace-nowrap">
           {[...Array(2)].map((_, i) => (
             <span key={i} className="text-sm text-muted-foreground mx-4">

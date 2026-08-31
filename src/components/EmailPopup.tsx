@@ -31,7 +31,7 @@ const EmailPopup = () => {
 
   return (
     <div className="fixed inset-0 z-[70] flex items-center justify-center p-4">
-      <div className="absolute inset-0 bg-navy-deep/80 backdrop-blur-sm" onClick={handleClose} />
+      <div className="absolute inset-0 bg-foreground/50 backdrop-blur-sm" onClick={handleClose} />
       <div className="relative w-full max-w-md animate-popup-in">
         <div className="glass-card-elevated rounded-3xl overflow-hidden">
           {/* Top gradient accent */}
@@ -67,7 +67,7 @@ const EmailPopup = () => {
                       required
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full pl-11 pr-4 py-3.5 rounded-xl bg-muted border border-[rgba(255,255,255,0.08)] text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors text-sm"
+                      className="w-full pl-11 pr-4 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                     />
                   </div>
                   <button

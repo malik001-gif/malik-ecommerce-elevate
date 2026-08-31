@@ -20,7 +20,7 @@ const serviceLinks = [
 
 const Footer = () => {
   return (
-    <footer className="bg-navy-deep border-t border-[rgba(255,255,255,0.05)] pt-16 pb-8">
+    <footer className="bg-navy-deep border-t border-border pt-16 pb-8">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           <div className="lg:col-span-1">
@@ -62,7 +62,7 @@ const Footer = () => {
           </div>
         </div>
 
-        <div className="border-t border-[rgba(255,255,255,0.05)] pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="border-t border-border pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-sm text-muted-foreground">© 2025 Malik. All rights reserved.</p>
           <p className="text-sm text-muted-foreground">Built with passion for e-commerce</p>
         </div>
