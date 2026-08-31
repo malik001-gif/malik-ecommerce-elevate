@@ -22,10 +22,10 @@ const ContactSection = () => {
 
         <div className="grid lg:grid-cols-2 gap-12 max-w-5xl mx-auto">
           <form onSubmit={handleSubmit} className="animate-fade-up space-y-5">
-            <input type="text" placeholder="Full Name" required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-[rgba(255,255,255,0.08)] text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors" />
-            <input type="email" placeholder="Email Address" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-[rgba(255,255,255,0.08)] text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors" />
-            <input type="text" placeholder="WhatsApp Number" value={form.whatsapp} onChange={(e) => setForm({ ...form, whatsapp: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-[rgba(255,255,255,0.08)] text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors" />
-            <select value={form.type} onChange={(e) => setForm({ ...form, type: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-[rgba(255,255,255,0.08)] text-foreground focus:outline-none focus:border-primary transition-colors">
+            <input type="text" placeholder="Full Name" required value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors" />
+            <input type="email" placeholder="Email Address" required value={form.email} onChange={(e) => setForm({ ...form, email: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors" />
+            <input type="text" placeholder="WhatsApp Number" value={form.whatsapp} onChange={(e) => setForm({ ...form, whatsapp: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors" />
+            <select value={form.type} onChange={(e) => setForm({ ...form, type: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-border text-foreground focus:outline-none focus:border-primary transition-colors">
               <option value="" className="bg-navy-card">Project Type</option>
               <option value="new" className="bg-navy-card">New Store Setup</option>
               <option value="redesign" className="bg-navy-card">Store Redesign</option>
@@ -33,7 +33,7 @@ const ContactSection = () => {
               <option value="dropshipping" className="bg-navy-card">Dropshipping</option>
               <option value="other" className="bg-navy-card">Other</option>
             </select>
-            <textarea placeholder="Message" rows={4} required value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-[rgba(255,255,255,0.08)] text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors resize-none" />
+            <textarea placeholder="Message" rows={4} required value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} className="w-full px-5 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors resize-none" />
             <button type="submit" className="w-full py-3.5 bg-primary text-primary-foreground font-semibold rounded-full hover:scale-[1.02] transition-transform glow-teal-sm flex items-center justify-center gap-2">
               <Send size={18} /> Send Message
             </button>

@@ -39,7 +39,7 @@ const PortfolioSection = () => {
           {filtered.map((p) => (
             <div key={p.title} className="animate-fade-up glass-card rounded-2xl overflow-hidden group hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
               <div className={`h-48 bg-gradient-to-br ${p.gradient} relative overflow-hidden`}>
-                <div className="absolute inset-0 bg-navy-deep/0 group-hover:bg-navy-deep/50 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
+                <div className="absolute inset-0 bg-foreground/0 group-hover:bg-foreground/50 transition-all flex items-center justify-center opacity-0 group-hover:opacity-100">
                   <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" className="px-5 py-2 bg-primary text-primary-foreground text-sm font-semibold rounded-full hover:scale-105 transition-transform">
                     View Store
                   </a>

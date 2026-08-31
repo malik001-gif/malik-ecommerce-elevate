@@ -6,50 +6,51 @@
 
 @layer base {
   :root {
-    --background: 0 0% 100%;
-    --foreground: 222 47% 11%;
+    --background: 30 33% 98%;
+    --foreground: 0 0% 7%;
 
     --card: 0 0% 100%;
-    --card-foreground: 222 47% 11%;
+    --card-foreground: 0 0% 7%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 222 47% 11%;
+    --popover-foreground: 0 0% 7%;
 
-    --primary: 168 92% 36%;
+    --primary: 16 100% 52%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 245 80% 58%;
-    --secondary-foreground: 0 0% 100%;
+    --secondary: 73 91% 56%;
+    --secondary-foreground: 0 0% 7%;
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 18% 42%;
+    --muted: 30 20% 95%;
+    --muted-foreground: 0 0% 40%;
 
-    --accent: 168 92% 36%;
-    --accent-foreground: 0 0% 100%;
+    --accent: 73 91% 56%;
+    --accent-foreground: 0 0% 7%;
 
     --destructive: 0 84% 55%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 25% 88%;
-    --input: 214 25% 88%;
-    --ring: 168 92% 36%;
+    --border: 30 12% 89%;
+    --input: 30 12% 89%;
+    --ring: 16 100% 52%;
 
-    --radius: 0.75rem;
+    --radius: 0.875rem;
 
     --sidebar-background: 0 0% 100%;
-    --sidebar-foreground: 222 47% 11%;
-    --sidebar-primary: 168 92% 36%;
+    --sidebar-foreground: 0 0% 7%;
+    --sidebar-primary: 16 100% 52%;
     --sidebar-primary-foreground: 0 0% 100%;
-    --sidebar-accent: 210 40% 96%;
-    --sidebar-accent-foreground: 222 47% 11%;
-    --sidebar-border: 214 25% 88%;
-    --sidebar-ring: 168 92% 36%;
+    --sidebar-accent: 30 20% 95%;
+    --sidebar-accent-foreground: 0 0% 7%;
+    --sidebar-border: 30 12% 89%;
+    --sidebar-ring: 16 100% 52%;
 
-    --navy-deep: 0 0% 100%;
-    --navy-light: 195 60% 97%;
+    --navy-deep: 30 33% 98%;
+    --navy-light: 30 25% 96%;
     --glass-bg: 0 0% 100%;
-    --glass-border: 214 25% 88%;
+    --glass-border: 30 12% 89%;
   }
+
 
 }
 
@@ -71,24 +72,22 @@
 @layer utilities {
   .glass-card {
     background: hsl(var(--card));
-    backdrop-filter: blur(16px);
     border: 1px solid hsl(var(--border));
-    box-shadow: 0 4px 20px -8px hsl(222 47% 11% / 0.12);
+    box-shadow: 0 6px 24px -12px hsl(0 0% 7% / 0.16);
   }
 
   .glass-card-elevated {
     background: hsl(var(--card));
-    backdrop-filter: blur(20px);
     border: 1px solid hsl(var(--border));
-    box-shadow: 0 16px 40px -16px hsl(222 47% 11% / 0.18);
+    box-shadow: 0 20px 48px -20px hsl(0 0% 7% / 0.22);
   }
 
   .glow-teal {
-    box-shadow: 0 10px 24px -8px hsl(var(--primary) / 0.5), 0 0 40px hsl(var(--primary) / 0.15);
+    box-shadow: 0 12px 28px -10px hsl(var(--primary) / 0.55), 0 0 0 1px hsl(var(--primary) / 0.1);
   }
 
   .glow-teal-sm {
-    box-shadow: 0 6px 16px -6px hsl(var(--primary) / 0.45);
+    box-shadow: 0 8px 18px -8px hsl(var(--primary) / 0.5);
   }
 
   .gradient-border {
@@ -101,7 +100,7 @@
     inset: -1px;
     border-radius: inherit;
     padding: 1.5px;
-    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(330 85% 58%), hsl(var(--primary)));
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--secondary)), hsl(16 100% 52%), hsl(var(--primary)));
     background-size: 300% 300%;
     animation: gradient-shift 5s ease infinite;
     -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
@@ -112,7 +111,7 @@
   }
 
   .text-gradient {
-    background: linear-gradient(135deg, hsl(168 92% 34%), hsl(245 80% 58%), hsl(330 85% 55%));
+    background: linear-gradient(120deg, hsl(16 100% 52%), hsl(24 100% 50%), hsl(6 92% 52%));
     background-size: 200% 200%;
     animation: gradient-shift 4s ease infinite;
     -webkit-background-clip: text;
@@ -121,12 +120,13 @@
   }
 
   .text-gradient-static {
-    background: linear-gradient(135deg, hsl(168 92% 34%), hsl(245 80% 58%));
+    background: linear-gradient(120deg, hsl(16 100% 52%), hsl(6 92% 52%));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
 
   }
+
 
   .animate-fade-up {
     opacity: 0;
