@@ -75,7 +75,7 @@ const HeroSection = () => {
       <div className="absolute bottom-0 left-0 right-0 py-4 bg-foreground text-background border-y border-foreground overflow-hidden">
         <div className="flex animate-marquee whitespace-nowrap">
           {[...Array(2)].map((_, i) => (
-            <span key={i} className="text-sm text-muted-foreground mx-4">
+            <span key={i} className="text-sm font-medium tracking-wide text-background/70 mx-4">
               Shopify Store Setup • Theme Customization • Speed Optimization • Dropshipping Setup • Product Upload • Payment Integration • Landing Page Design • App Integration •&nbsp;
             </span>
           ))}

@@ -20,7 +20,7 @@ const serviceLinks = [
 
 const Footer = () => {
   return (
-    <footer className="bg-navy-deep border-t border-border pt-16 pb-8">
+    <footer className="bg-muted border-t border-border pt-16 pb-8">
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           <div className="lg:col-span-1">
