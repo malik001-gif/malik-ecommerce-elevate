@@ -8,6 +8,7 @@ const navLinks = [
   { label: 'Services', href: '#services' },
   { label: 'Portfolio', href: '#portfolio' },
   { label: 'Reviews', href: '#testimonials' },
+  { label: 'UGC Videos', href: '#ugc' },
   { label: 'Resources', href: '#resources' },
   { label: 'Contact', href: '#contact' },
 ];
