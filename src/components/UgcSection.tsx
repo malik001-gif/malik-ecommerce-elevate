@@ -81,6 +81,8 @@ const UgcVideoCard = ({ video }: { video: UgcVideo }) => {
 const UgcSection = ({ videos }: UgcSectionProps) => {
   const ref = useScrollAnimation();
 
+  if (!videos.length) return null;
+
   return (
     <section id="ugc" className="py-20 md:py-28 bg-background" ref={ref}>
       <div className="container mx-auto px-4 md:px-6">
