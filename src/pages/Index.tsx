@@ -9,6 +9,8 @@ import WhyChooseSection from '@/components/WhyChooseSection';
 import PortfolioSection from '@/components/PortfolioSection';
 import ProcessSection from '@/components/ProcessSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
+import UgcSection from '@/components/UgcSection';
+import { ugcVideos } from '@/data/ugcVideos';
 import PricingSection from '@/components/PricingSection';
 import AuditSection from '@/components/AuditSection';
 import ResourcesSection from '@/components/ResourcesSection';
@@ -32,6 +34,7 @@ const Index = () => {
       <PortfolioSection />
       <ProcessSection />
       <TestimonialsSection />
+      <UgcSection videos={ugcVideos} />
       <PricingSection />
       <AuditSection />
       <ResourcesSection />
