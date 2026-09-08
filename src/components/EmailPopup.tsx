@@ -83,11 +83,22 @@ const EmailPopup = () => {
                       className="w-full pl-11 pr-4 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors text-sm"
                     />
                   </div>
+                  <div className="relative">
+                    <Store size={18} className="absolute left-4 top-1/2 -translate-y-1/2 text-muted-foreground" />
+                    <input
+                      type="text"
+                      placeholder="Your store link (e.g. mystore.com)"
+                      value={storeLink}
+                      onChange={(e) => setStoreLink(e.target.value)}
+                      className="w-full pl-11 pr-4 py-3.5 rounded-xl bg-muted border border-border text-foreground placeholder:text-muted-foreground focus:outline-none focus:border-primary transition-colors text-sm"
+                    />
+                  </div>
                   <button
                     type="submit"
-                    className="w-full py-3.5 bg-primary text-primary-foreground font-semibold rounded-xl hover:scale-[1.02] transition-transform glow-teal-sm flex items-center justify-center gap-2 text-sm"
+                    disabled={loading}
+                    className="w-full py-3.5 bg-primary text-primary-foreground font-semibold rounded-xl hover:scale-[1.02] transition-transform glow-teal-sm flex items-center justify-center gap-2 text-sm disabled:opacity-60"
                   >
-                    Get My Free Audit <ArrowRight size={16} />
+                    {loading ? 'Sending...' : 'Get My Free Audit'} <ArrowRight size={16} />
                   </button>
                 </form>
 
