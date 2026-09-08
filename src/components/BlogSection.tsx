@@ -4,7 +4,7 @@ import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 const posts = [
   { title: '5 Shopify Mistakes New Store Owners Make (And How to Avoid Them)', cat: 'Tips', time: '5 min read', gradient: 'from-primary to-emerald-400', excerpt: 'Avoid the most common pitfalls that cost new store owners time and money.', url: 'https://fiverr.com/abdulmalik094' },
   { title: 'How to Boost Your Shopify Store Speed in 2024', cat: 'Optimization', time: '4 min read', gradient: 'from-secondary to-sky-400', excerpt: 'Proven strategies to dramatically improve your store loading speed.', url: 'https://fiverr.com/abdulmalik094' },
-  { title: 'The Ultimate Shopify Theme Checklist Before You Launch', cat: 'Setup', time: '6 min read', gradient: 'from-pink-500 to-orange-400', excerpt: 'Make sure your theme is launch-ready with this comprehensive checklist.', url: 'https://fiverr.com/abdulmalik094' },
+  { title: 'The Ultimate Shopify Theme Checklist Before You Launch', cat: 'Setup', time: '6 min read', gradient: 'from-fuchsia-500 to-rose-400', excerpt: 'Make sure your theme is launch-ready with this comprehensive checklist.', url: 'https://fiverr.com/abdulmalik094' },
 ];
 
 const BlogSection = () => {
