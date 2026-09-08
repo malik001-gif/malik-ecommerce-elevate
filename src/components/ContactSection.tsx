@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Mail, MessageCircle, ExternalLink, Clock, Send } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
+import { toast } from '@/hooks/use-toast';
 
 const ContactSection = () => {
   const ref = useScrollAnimation();
@@ -8,7 +9,10 @@ const ContactSection = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // placeholder
+    const text = `New project enquiry%0A%0AName: ${encodeURIComponent(form.name)}%0AEmail: ${encodeURIComponent(form.email)}%0AWhatsApp: ${encodeURIComponent(form.whatsapp || '-')}%0AProject: ${encodeURIComponent(form.type || 'Not specified')}%0A%0A${encodeURIComponent(form.message)}`;
+    window.open(`https://api.whatsapp.com/send/?phone=2347010686293&text=${text}&type=phone_number&app_absent=0`, '_blank', 'noopener,noreferrer');
+    toast({ title: 'Message ready to send', description: 'WhatsApp just opened with your details — hit send and I\'ll reply shortly.' });
+    setForm({ name: '', email: '', whatsapp: '', type: '', message: '' });
   };
 
   return (
