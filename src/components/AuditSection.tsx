@@ -1,5 +1,8 @@
-import { CheckCircle2, ArrowRight } from 'lucide-react';
+import { useState } from 'react';
+import { CheckCircle2, ArrowRight, Mail, Store } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
+import { supabase } from '@/integrations/supabase/client';
+import { toast } from 'sonner';
 
 const includes = [
   'Store speed & Core Web Vitals report',
@@ -10,6 +13,27 @@ const includes = [
 
 const AuditSection = () => {
   const ref = useScrollAnimation();
+  const [email, setEmail] = useState('');
+  const [storeLink, setStoreLink] = useState('');
+  const [loading, setLoading] = useState(false);
+  const [done, setDone] = useState(false);
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!email.trim()) return;
+    setLoading(true);
+    const { error } = await supabase
+      .from('audit_requests')
+      .insert({ email: email.trim(), store_link: storeLink.trim() || null });
+    setLoading(false);
+    if (error) {
+      toast.error('Something went wrong. Please try again.');
+      return;
+    }
+    setDone(true);
+    setEmail('');
+    setStoreLink('');
+  };
 
   return (
     <section id="audit" className="py-20 md:py-28" ref={ref}>
