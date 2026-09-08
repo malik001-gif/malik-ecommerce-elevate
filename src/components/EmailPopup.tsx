@@ -1,9 +1,13 @@
 import { useState, useEffect } from 'react';
-import { X, Mail, Gift, ArrowRight } from 'lucide-react';
+import { X, Mail, Gift, ArrowRight, Store } from 'lucide-react';
+import { supabase } from '@/integrations/supabase/client';
+import { toast } from 'sonner';
 
 const EmailPopup = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [email, setEmail] = useState('');
+  const [storeLink, setStoreLink] = useState('');
+  const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
 
   useEffect(() => {
@@ -19,12 +23,21 @@ const EmailPopup = () => {
     sessionStorage.setItem('email-popup-dismissed', 'true');
   };
 
-  const handleSubmit = (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!email.trim()) return;
+    setLoading(true);
+    const { error } = await supabase
+      .from('audit_requests')
+      .insert({ email: email.trim(), store_link: storeLink.trim() || null });
+    setLoading(false);
+    if (error) {
+      toast.error('Something went wrong. Please try again.');
+      return;
+    }
     setSubmitted(true);
     sessionStorage.setItem('email-popup-dismissed', 'true');
-    setTimeout(() => setIsOpen(false), 3000);
+    setTimeout(() => setIsOpen(false), 4000);
   };
 
   if (!isOpen) return null;
