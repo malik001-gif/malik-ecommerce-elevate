@@ -14,7 +14,30 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      audit_requests: {
+        Row: {
+          created_at: string
+          email: string
+          emailed_at: string | null
+          id: string
+          store_link: string | null
+        }
+        Insert: {
+          created_at?: string
+          email: string
+          emailed_at?: string | null
+          id?: string
+          store_link?: string | null
+        }
+        Update: {
+          created_at?: string
+          email?: string
+          emailed_at?: string | null
+          id?: string
+          store_link?: string | null
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
