@@ -1,36 +1,74 @@
-import { Search, Map, Code, Rocket } from 'lucide-react';
+import { Search, Map, Code, Eye, Rocket } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
+import processImg from '@/assets/process.jpg';
 
 const steps = [
-  { num: '01', icon: Search, title: 'Discovery', desc: 'We discuss your goals, target audience, brand vision, and project requirements in detail.' },
-  { num: '02', icon: Map, title: 'Planning', desc: 'I create a clear project roadmap with timeline, milestones, and deliverables agreed upfront.' },
-  { num: '03', icon: Code, title: 'Development', desc: 'I build your store with precision, keeping you updated with progress at every stage.' },
-  { num: '04', icon: Rocket, title: 'Launch & Support', desc: 'After testing and your approval, we go live! I stay available for post-launch support.' },
+  { num: '01', icon: Search, title: 'Discovery', desc: 'We understand your business, products and goals.' },
+  { num: '02', icon: Map, title: 'Strategy', desc: 'I identify what your store needs to improve.' },
+  { num: '03', icon: Code, title: 'Build / Optimize', desc: 'I implement the design, functionality and optimization.' },
+  { num: '04', icon: Eye, title: 'Review', desc: 'We go through the work and make adjustments.' },
+  { num: '05', icon: Rocket, title: 'Launch', desc: 'Your optimized store is ready to move forward.' },
 ];
 
 const ProcessSection = () => {
   const ref = useScrollAnimation();
 
+  const go = (href: string) => document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+
   return (
-    <section className="py-20 md:py-28" ref={ref}>
+    <section id="process" className="py-20 md:py-28" ref={ref}>
       <div className="container mx-auto px-4 md:px-6">
-        <div className="text-center mb-16 animate-fade-up">
-          <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">Process</p>
-          <h2 className="text-3xl md:text-4xl font-bold text-foreground mb-4">My Work Process</h2>
-          <p className="text-muted-foreground">Simple, transparent, and results-driven from day one</p>
+        {/* Heading + image */}
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center mb-16">
+          <div className="animate-fade-up">
+            <p className="text-primary text-sm font-semibold uppercase tracking-widest mb-3">Your Process</p>
+            <h2 className="text-3xl md:text-4xl font-bold text-foreground leading-tight mb-6">
+              From Idea to a Store <span className="text-gradient">You're Proud Of</span>
+            </h2>
+            <p className="text-muted-foreground leading-relaxed mb-8">
+              Working together should feel easy and transparent. Here's the simple path I follow to take your store from
+              a rough idea to a polished, ready-to-sell business — with you involved at every meaningful step.
+            </p>
+            <button
+              onClick={() => go('#contact')}
+              className="inline-flex items-center px-8 py-3.5 bg-primary text-primary-foreground font-semibold rounded-full hover:scale-105 transition-transform glow-teal"
+            >
+              Start Your Project
+            </button>
+          </div>
+
+          <div className="animate-fade-up">
+            <div className="relative">
+              <div className="absolute -inset-4 rounded-3xl bg-gradient-to-br from-primary/15 via-secondary/15 to-transparent blur-2xl" />
+              <div className="relative gradient-border rounded-3xl overflow-hidden glass-card">
+                <img
+                  src={processImg}
+                  alt="Planning workspace with wireframes, laptop and color swatches for a Shopify store build"
+                  loading="lazy"
+                  width={1280}
+                  height={960}
+                  className="w-full h-auto object-cover aspect-[4/3]"
+                />
+              </div>
+            </div>
+          </div>
         </div>
 
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        {/* Steps */}
+        <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
           {steps.map((step, i) => (
-            <div key={step.num} className="animate-fade-up text-center relative">
+            <div
+              key={step.num}
+              className="animate-fade-up glass-card rounded-2xl p-6 text-center relative hover:border-primary/30 hover:-translate-y-1 transition-all"
+            >
               {i < steps.length - 1 && (
-                <div className="hidden lg:block absolute top-10 left-[60%] w-[80%] h-[2px] bg-gradient-to-r from-primary/40 to-transparent" />
+                <div className="hidden lg:block absolute top-1/2 -right-3 w-6 h-[2px] bg-gradient-to-r from-primary/40 to-transparent" />
               )}
-              <div className="text-5xl font-bold text-primary/20 mb-4">{step.num}</div>
-              <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
-                <step.icon className="text-primary" size={28} />
+              <div className="text-4xl font-bold text-primary/20 mb-3">{step.num}</div>
+              <div className="w-14 h-14 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                <step.icon className="text-primary" size={26} />
               </div>
-              <h3 className="text-lg font-semibold text-foreground mb-2">{step.title}</h3>
+              <h3 className="text-base font-semibold text-foreground mb-2">{step.title}</h3>
               <p className="text-muted-foreground text-sm">{step.desc}</p>
             </div>
           ))}
