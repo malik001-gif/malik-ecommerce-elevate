@@ -1,3 +1,4 @@
+Website deployment update
 # Malik's Shopify Studio
 
 Build me a full professional portfolio website for Malik, a Shopify freelancer and Fiverr Level 2 Seller. Use the following complete specifications:
