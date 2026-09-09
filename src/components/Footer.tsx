@@ -1,4 +1,5 @@
 import { ArrowUp, Mail, MessageCircle, ExternalLink } from 'lucide-react';
+import logo from '@/assets/malik-ecom-logo.jpg.asset.json';
 
 const quickLinks = [
   { label: 'Home', href: '#home' },
@@ -24,7 +25,10 @@ const Footer = () => {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           <div className="lg:col-span-1">
-            <div className="text-2xl font-bold text-primary mb-2">Malik.</div>
+            <div className="flex items-center gap-2.5 mb-3">
+              <img src={logo.url} alt="Malik Ecom logo" className="h-12 w-12 rounded-full object-cover" />
+              <span className="text-2xl font-bold text-foreground">Malik<span className="text-primary"> Ecom</span></span>
+            </div>
             <p className="text-sm text-muted-foreground mb-1">Shopify Expert | Fiverr Level 2 Seller</p>
             <p className="text-sm text-muted-foreground mb-4">Helping brands build powerful e-commerce stores that convert.</p>
             <div className="flex gap-3">
