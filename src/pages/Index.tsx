@@ -33,6 +33,7 @@ const Index = () => {
       <PlatformsSection />
       <WhyChooseSection />
       <PortfolioSection />
+      <DifferentSection />
       <ProcessSection />
       <TestimonialsSection />
       <UgcSection videos={ugcVideos} />
