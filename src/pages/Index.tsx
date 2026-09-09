@@ -7,6 +7,7 @@ import ServicesSection from '@/components/ServicesSection';
 import PlatformsSection from '@/components/PlatformsSection';
 import WhyChooseSection from '@/components/WhyChooseSection';
 import PortfolioSection from '@/components/PortfolioSection';
+import DifferentSection from '@/components/DifferentSection';
 import ProcessSection from '@/components/ProcessSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import UgcSection from '@/components/UgcSection';
