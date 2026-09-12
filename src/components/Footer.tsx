@@ -1,5 +1,5 @@
 import { ArrowUp, Mail, MessageCircle, ExternalLink } from 'lucide-react';
-import logo from '@/assets/malik-ecom-logo.jpg.asset.json';
+const logo = { url: '/assets/malik-ecom-logo.jpg' };
 
 const quickLinks = [
   { label: 'Home', href: '#home' },

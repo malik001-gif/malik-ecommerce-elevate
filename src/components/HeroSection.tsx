@@ -1,6 +1,6 @@
 import { Star, ShoppingBag, Zap } from 'lucide-react';
 import { useCountUp } from '@/hooks/useCountUp';
-import logoAsset from '@/assets/malik-ecom-logo.jpg.asset.json';
+const logoAsset = { url: '/assets/malik-ecom-logo.jpg' };
 
 const HeroSection = () => {
   const projects = useCountUp(50);
