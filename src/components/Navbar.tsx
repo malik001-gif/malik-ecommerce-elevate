@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Menu, X } from 'lucide-react';
-import logo from '@/assets/malik-ecom-logo.jpg.asset.json';
+const logo = { url: '/assets/malik-ecom-logo.jpg' };
 
 const navLinks = [
   { label: 'Home', href: '#home' },

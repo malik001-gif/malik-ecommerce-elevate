@@ -1,7 +1,7 @@
 import { Download, Award, Users, CheckCircle, Clock } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { useEffect, useRef, useState } from 'react';
-import logo from '@/assets/malik-ecom-logo.jpg.asset.json';
+const logo = { url: '/assets/malik-ecom-logo.jpg' };
 
 
 const skills = [
