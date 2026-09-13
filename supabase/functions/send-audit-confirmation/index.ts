@@ -1,7 +1,7 @@
 import { corsHeaders } from 'npm:@supabase/supabase-js@2/cors'
 
 const GATEWAY_URL = 'https://connector-gateway.lovable.dev/resend'
-const FROM_ADDRESS = 'Malik Ecom <hello@malikecom.site>'
+const FROM_ADDRESS = 'Malik Ecom <info@malikecom.site>'
 
 Deno.serve(async (req) => {
   if (req.method === 'OPTIONS') {
