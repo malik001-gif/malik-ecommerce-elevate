@@ -30,6 +30,11 @@ const AuditSection = () => {
       toast.error('Something went wrong. Please try again.');
       return;
     }
+    supabase.functions
+      .invoke('send-audit-confirmation', { body: { email: email.trim() } })
+      .then(({ error: fnError }) => {
+        if (fnError) console.error('Confirmation email failed:', fnError);
+      });
     setDone(true);
     setEmail('');
     setStoreLink('');

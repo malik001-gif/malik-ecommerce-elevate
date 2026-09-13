@@ -35,6 +35,11 @@ const EmailPopup = () => {
       toast.error('Something went wrong. Please try again.');
       return;
     }
+    supabase.functions
+      .invoke('send-audit-confirmation', { body: { email: email.trim() } })
+      .then(({ error: fnError }) => {
+        if (fnError) console.error('Confirmation email failed:', fnError);
+      });
     setSubmitted(true);
     sessionStorage.setItem('email-popup-dismissed', 'true');
     setTimeout(() => setIsOpen(false), 4000);
