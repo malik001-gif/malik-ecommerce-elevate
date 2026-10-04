@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { CheckCircle2, ArrowRight, Mail, Store } from 'lucide-react';
+import { CheckCircle2, ArrowRight, Mail, Store, MessageCircle } from 'lucide-react';
 import { useScrollAnimation } from '@/hooks/useScrollAnimation';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';

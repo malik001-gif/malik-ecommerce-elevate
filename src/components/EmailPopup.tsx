@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { X, Mail, Gift, ArrowRight, Store } from 'lucide-react';
+import { X, Mail, Gift, ArrowRight, Store, MessageCircle } from 'lucide-react';
 import { supabase } from '@/integrations/supabase/client';
 import { toast } from 'sonner';
 
