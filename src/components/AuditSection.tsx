@@ -53,11 +53,21 @@ const AuditSection = () => {
               Send me your store link and I'll record a short walkthrough showing exactly what's costing you sales — no charge, no obligation.
             </p>
             {done ? (
-              <div className="glass-card rounded-2xl p-6 flex items-start gap-3">
-                <CheckCircle2 className="text-primary shrink-0 mt-0.5" size={22} />
-                <p className="text-foreground text-sm">
-                  Got it! Your audit request is in. I'll review your store and get back to you shortly.
-                </p>
+              <div className="glass-card rounded-2xl p-6">
+                <div className="flex items-start gap-3 mb-4">
+                  <CheckCircle2 className="text-primary shrink-0 mt-0.5" size={22} />
+                  <p className="text-foreground text-sm">
+                    Got it! Your audit request is in. I'll review your store and get back to you shortly.
+                  </p>
+                </div>
+                <a
+                  href="https://api.whatsapp.com/send/?phone=2347010686293&text=Hi%20Malik%2C%20I%20just%20dropped%20my%20store%20link%20for%20the%20free%20audit%20%E2%80%94%20let%27s%20chat.&type=phone_number&app_absent=0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 bg-green-500 text-background font-semibold rounded-full hover:scale-105 transition-transform"
+                >
+                  <MessageCircle size={18} /> Chat Me on WhatsApp Now
+                </a>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="space-y-3 max-w-md">

@@ -117,9 +117,17 @@ const EmailPopup = () => {
                   <Mail className="text-primary" size={28} />
                 </div>
                 <h3 className="text-2xl font-bold text-foreground mb-2">You're In! 🎉</h3>
-                <p className="text-muted-foreground text-sm">
-                  Check your inbox for your free Shopify store audit checklist.
+                <p className="text-muted-foreground text-sm mb-5">
+                  Check your inbox for your free Shopify store audit checklist. Want faster help? Chat me on WhatsApp — always active.
                 </p>
+                <a
+                  href="https://api.whatsapp.com/send/?phone=2347010686293&text=Hi%20Malik%2C%20I%20just%20dropped%20my%20email%20on%20your%20site%20%E2%80%94%20I%27d%20like%20help%20with%20my%20store.&type=phone_number&app_absent=0"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="w-full py-3.5 bg-green-500 text-background font-semibold rounded-xl hover:scale-[1.02] transition-transform flex items-center justify-center gap-2 text-sm"
+                >
+                  <MessageCircle size={18} /> Chat Me on WhatsApp Now
+                </a>
               </div>
             )}
           </div>
